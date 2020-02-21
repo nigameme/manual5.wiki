@@ -1,4 +1,4 @@
-[PDFダウンロード]()  
+
 
 ## 各部名称
 ![](https://i.imgur.com/CIYZaVf.jpg)
